@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Program 14 Hari – Reset Anak & Orang Tua</title>
+
+<style>
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+body {
+    line-height: 1.6;
+    color: #333;
+    background: linear-gradient(135deg, #e6f0ff 0%, #ffffff 100%);
+}
+
+a {
+    text-decoration: none;
+}
+
+.container {
+    max-width: 800px;
+    margin: auto;
+    padding: 20px;
+}
+
+header {
+    text-align: center;
+    padding: 30px 10px;
+}
+
+header h1 {
+    font-size: 1.8rem;
+    color: #0047b3;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 1rem;
+    color: #555;
+}
+
+section {
+    margin: 30px 0;
+    padding: 20px;
+    background: rgba(0,71,179,0.05);
+    border-radius: 10px;
+}
+
+section h2 {
+    font-size: 1.3rem;
+    color: #0047b3;
+    margin-bottom: 15px;
+}
+
+section p, section li {
+    font-size: 0.95rem;
+    margin-bottom: 10px;
+}
+
+ul {
+    margin-left: 20px;
+    margin-bottom: 10px;
+}
+
+li {
+    margin-bottom: 5px;
+}
+
+.btn {
+    
+    background-color: #0047b3;
+    color: #fff;
+    padding: 12px 25px;
+    border-radius: 8px;
+    margin-top: 20px;
+    transition: 0.3s;
+    display: flex;
+    text-align: center;
+}
+
+.btn:hover {
+    background-color: #0066ff;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    font-size: 0.9rem;
+    color: #555;
+}
+
+/* RESPONSIVE DESKTOP */
+@media(min-width: 768px){
+    header h1 {
+        font-size: 2.2rem;
+    }
+    section h2 {
+        font-size: 1.6rem;
+    }
+}
+
+</style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🌟 PROGRAM 14 HARI – RESET ANAK & ORANG TUA</h1>
+            <p>Kembalikan Keberanian, Kepercayaan Diri, & Kehalusan Hati Anak Tanpa Perintah, Bentakan, atau Drama.</p>
+        </header>
+
+        <section>
+            <h2>❤️ Apakah Anda Pernah Mengalami Ini?</h2>
+            <ul>
+                <li>Ia takut maju ke depan kelas</li>
+                <li>Ia mudah menangis saat diminta mencoba sesuatu</li>
+                <li>Ia malu bertemu orang baru</li>
+                <li>Ia rendah diri dibanding kakak/teman</li>
+                <li>Ia berkata, “Aku nggak bisa…” bahkan sebelum mencoba</li>
+                <li>Atau… ia sulit mendengar ketika diberi arahan</li>
+            </ul>
+            <p>Dan sebagai orang tua kadang merasa:</p>
+            <ul>
+                <li>“Aku sayang sekali dengan anakku… tapi bingung harus mulai dari mana.”</li>
+                <li>“Aku nggak mau dia tumbuh jadi anak yang takut pada hidup.”</li>
+                <li>“Aku takut anakku kehilangan masa depan karena kurang percaya diri.”</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>🌱 Mengapa Program Ini Dibuat?</h2>
+            <p>“Anak berubah bukan karena mereka disuruh. Anak berubah ketika orang tua berubah cara mendampingi.”</p>
+            <ul>
+                <li>Ilmu menyembuhkan rasa takut anak</li>
+                <li>Teknik komunikasi lembut untuk orang tua</li>
+                <li>Latihan harian yang sederhana</li>
+                <li>Pendampingan langsung bersama saya</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>🔥 Apa yang Akan Terjadi Pada Anak Anda?</h2>
+            <ul>
+                <li>Anak lebih berani berbicara</li>
+                <li>Mulai percaya diri mencoba hal baru</li>
+                <li>Lebih mudah diarahkan</li>
+                <li>Lebih kuat secara emosi</li>
+                <li>Tidak mudah menyerah</li>
+                <li>Lebih ceria & tenang</li>
+                <li>Hubungan orang tua–anak harmonis</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>🧠 Isi Program 14 Hari</h2>
+            <ul>
+                <li>HARI 1–3: Mendengarkan Emosi Anak</li>
+                <li>HARI 4–7: Membangun Rasa Berharga Diri</li>
+                <li>HARI 8–10: Menguatkan Mental Anak</li>
+                <li>HARI 11–14: Reset Orang Tua</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>🎥 BONUS SPESIAL</h2>
+            <p>Akses Video Tutorial melalui QR Code. Setiap teknik dijelaskan ulang dalam bentuk video.</p>
+        </section>
+
+        <section>
+            <h2>🧩 Apa Saja yang Didapat?</h2>
+            <ul>
+                <li>4x Zoom Coaching (Orang Tua)</li>
+                <li>14 Hari Pendampingan WhatsApp Group</li>
+                <li>14 Latihan Praktis (7–10 menit/hari)</li>
+                <li>Video Tutorial melalui QR Code</li>
+                <li>Template Komunikasi Positif</li>
+                <li>Afirmasi Anak Sebelum Tidur</li>
+                <li>Akses Rekaman Zoom</li>
+                <li>Sertifikat (Opsional)</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>💵 Investasi</h2>
+            <p>EARLY BIRD (Hanya 20 Kursi Pertama) 🔥 Rp997.000</p>
+            <p>Harga Normal Rp1.497.000</p>
+        </section>
+
+        <section style="text-align:center;">
+            
+            <a href="https://wa.me/62811834992" class="btn">👉 TANYA ADMIN</a>
+        </section>
+
+        <footer>
+            <p>🌟 Anak Anda tidak perlu menjadi anak paling berani di kelas. Cukup versi terbaik dirinya sendiri.</p>
+        </footer>
+    </div>
+</body>
+</html>
